@@ -1,0 +1,9 @@
+
+:root {
+    --main-bg-color: black;
+}
+
+.root {
+    @console.log This is an informative message
+    background-color: var(--main-bg-color);
+}
